@@ -69,5 +69,4 @@ Items | 16
 
 lesson4が終わった段階のプロジェクト
 
-https://github.com/kunitoku/ActionGame/tree/533f7bb2406ed9ee299071653a29c5267c56db4d
-
+https://github.com/kunitoku/ActionGame/tree/0b4b8a773bd6e656ae3466ce50c1d298ca485bee

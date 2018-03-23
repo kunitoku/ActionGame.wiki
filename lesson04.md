@@ -21,9 +21,30 @@ Projectタブの下のエリアで右クリックしたらメニューが表示�
 
 ![](images/201803230923.png)
 
-先ほど追加した `Sprites` フォルダに、`Sunnyland` から `Environment` `Items` `player` フォルダをドラックして移動します。 残りの `Sunnyland` フォルダは不要になりましたので削除しても大丈夫です。
+先ほど追加した `Sprites` フォルダに、`Sunnyland` から `Environment` `Items` `player` フォルダをドラックして移動します。 残りの `Sunnyland` フォルダは不要になりましたので、削除しても大丈夫です。
 
 ![](images/201803230927.png)
+
+## テクスチャの設定を変更
+
+インポートしてきたテクスチャを、そのまま使用すると画面に対して小さくなってしまうので、各テクスチャの設定を変更します。
+
+先ほど追加した `player` フォルダ内のテクスチャを全て選択して、`Pixels To Units` を `33` に変更後、 `Apply` ボタンを押して変更してください。
+
+>Texture Type: Sprite (2D と UI)  
+>Pixels To Units … ワールド座標における 1 距離単位に相当するスプライト画像イメージの幅/高さのピクセル数です。
+
+https://docs.unity3d.com/ja/540/Manual/class-TextureImporter.html
+
+![](images/201803231043.png)
+
+あと同じように、`Environment` `Items` を変更してください。
+
+フォルダ | Pixels To Units
+:-- | :--
+player | 33
+Environment | 16
+Items | 16
 
 
 ## スマートフォン用の設定

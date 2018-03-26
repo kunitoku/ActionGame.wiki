@@ -55,3 +55,8 @@ https://docs.unity3d.com/ja/current/Manual/Collider2D.html
 
 ![](images/201803260950.png)
 
+---
+
+lesson5が終わった段階のプロジェクト
+
+https://github.com/kunitoku/ActionGame/tree/e6016470b7b1cb35c6523ae2f6f459d563cff49a

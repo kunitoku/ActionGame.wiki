@@ -152,4 +152,4 @@ _rigid2D.velocity = Vector2.zero;
 
 lesson8が終わった段階のプロジェクト
 
-https://github.com/kunitoku/ActionGame/tree/41920c3a1bf447475bc43a90346ec6c1c657c327
+https://github.com/kunitoku/ActionGame/tree/19ca9e4946f84984ec17e19de76090e086c216be

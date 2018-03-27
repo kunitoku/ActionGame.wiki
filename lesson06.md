@@ -1,5 +1,7 @@
 # プレイヤーの操作
 
+プレイヤーが重力にしたがって落ちるところまで出来たので、次はキーボードのスペースを押したらジャンプ、左右を押したら移動する処理を追加していきます。それとスマホでも操作できるようにしたいと思います。
+
 ## スクリプトの追加
 
 プロジェクトウインドウ内で右クリックして、 `Create > C# Script` を選択して、ファイル名を `PlayerController` にする。
@@ -162,3 +164,9 @@ public class PlayerController : MonoBehaviour
     }
 }
 ```
+
+---
+
+lesson6が終わった段階のプロジェクト
+
+https://github.com/kunitoku/ActionGame/tree/5b963589630611e5c25096d302ecbcfb770ae2f0

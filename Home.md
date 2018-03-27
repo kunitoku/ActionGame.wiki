@@ -6,3 +6,4 @@
 4. [ゲームシーンを作成する準備](https://github.com/kunitoku/ActionGame/wiki/lesson04)
 5. [2D 物理演算](https://github.com/kunitoku/ActionGame/wiki/lesson05)
 6. [プレイヤーの操作](https://github.com/kunitoku/ActionGame/wiki/lesson06)
+6. [アニメーション](https://github.com/kunitoku/ActionGame/wiki/lesson07)

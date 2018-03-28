@@ -8,3 +8,4 @@
 6. [プレイヤーの操作](https://github.com/kunitoku/ActionGame/wiki/lesson06)
 7. [アニメーション](https://github.com/kunitoku/ActionGame/wiki/lesson07)
 8. [ステージを作成](https://github.com/kunitoku/ActionGame/wiki/lesson08)
+9. [シーン](https://github.com/kunitoku/ActionGame/wiki/lesson09)
